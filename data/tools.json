@@ -1,7 +1,7 @@
 {
   "keyword": "replicate alternative",
   "title": "Replicate Alternative Platforms: 8 Hosts Compared on Deploys and Webhooks",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-15",
   "capabilityChecks": [
     {
       "key": "runsAChainInOneCall",
@@ -90,11 +90,11 @@
         "officialMcpServer": true
       },
       "live": {
-        "stars": 991,
-        "lastPush": "2026-12-07T19:06:06Z",
+        "stars": 996,
+        "lastPush": "2026-12-10T18:18:17Z",
         "latestRelease": "fal_client_v1.1.0",
         "latestReleaseDate": "2026-12-04",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-15"
       }
     },
     {
@@ -125,11 +125,11 @@
         "officialMcpServer": true
       },
       "live": {
-        "stars": 1251,
-        "lastPush": "2026-12-07T19:31:57Z",
-        "latestRelease": "v0.18.45",
-        "latestReleaseDate": "2026-12-03",
-        "checkedAt": "2026-12-07"
+        "stars": 1254,
+        "lastPush": "2026-12-15T00:08:46Z",
+        "latestRelease": "v0.18.48",
+        "latestReleaseDate": "2026-12-11",
+        "checkedAt": "2026-12-15"
       }
     },
     {
@@ -160,11 +160,11 @@
         "officialMcpServer": true
       },
       "live": {
-        "stars": 319,
-        "lastPush": "2026-12-07T19:14:14Z",
-        "latestRelease": "v2.4.1",
-        "latestReleaseDate": "2026-12-01",
-        "checkedAt": "2026-12-07"
+        "stars": 318,
+        "lastPush": "2026-12-14T23:59:16Z",
+        "latestRelease": "v2.5.0",
+        "latestReleaseDate": "2026-12-11",
+        "checkedAt": "2026-12-15"
       }
     },
     {
@@ -196,10 +196,10 @@
       },
       "live": {
         "stars": 3,
-        "lastPush": "2026-12-07T16:59:47Z",
-        "latestRelease": "v2.2.0",
-        "latestReleaseDate": "2026-12-07",
-        "checkedAt": "2026-12-07"
+        "lastPush": "2026-12-10T20:08:37Z",
+        "latestRelease": "v2.4.1",
+        "latestReleaseDate": "2026-12-10",
+        "checkedAt": "2026-12-15"
       }
     },
     {
@@ -234,7 +234,7 @@
         "lastPush": "2026-12-03T05:54:14Z",
         "latestRelease": "v2.0.6",
         "latestReleaseDate": "2026-12-01",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-15"
       }
     },
     {
@@ -265,11 +265,11 @@
         "officialMcpServer": null
       },
       "live": {
-        "stars": 542,
-        "lastPush": "2026-12-07T16:39:43Z",
+        "stars": 545,
+        "lastPush": "2026-12-14T22:55:09Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-15"
       }
     },
     {
@@ -300,11 +300,11 @@
         "officialMcpServer": true
       },
       "live": {
-        "stars": 4112,
-        "lastPush": "2026-12-07T15:38:23Z",
-        "latestRelease": "v2.6.0",
-        "latestReleaseDate": "2026-12-04",
-        "checkedAt": "2026-12-07"
+        "stars": 4137,
+        "lastPush": "2026-12-14T21:40:08Z",
+        "latestRelease": "v2.7.0",
+        "latestReleaseDate": "2026-12-10",
+        "checkedAt": "2026-12-15"
       }
     }
   ]
